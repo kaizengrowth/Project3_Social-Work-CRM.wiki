@@ -3,6 +3,7 @@ COMPLETED:
 1. Set up our database: config, migration files, seed files (Andrea)
 2. Set up routes, model, controller (Kai and Bartin)
 3. Server is running and we are able to fetch data and display to user (Bartin)
-4. Set up initial React views and components (Kai)
+4. Set up initial React views and components, back end passport/auth (Kai)
 5. Set up Student Profile and Student List components (Bartin)
 
+GOAL FOR TOMORROW:  Authentication and user registration from backend to front end
