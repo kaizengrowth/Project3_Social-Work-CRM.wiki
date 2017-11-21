@@ -26,7 +26,7 @@ Authentication and user registration from backend to front end
 ## STAND-UPS & EVALUATIONS:
 
 ### Kai 
-_(+)_ I think we worked really well together! We checked off almost everything on our list for today. We are keeping a great pace! GO TEAM!
+_(+)_ I think we worked really well together! We checked off almost everything on our list for today. We are keeping a great pace! GO TEAM! <br>
 _(∆)_ Let's do a check-in as soon as we get together in the morning tomorrow. :-) Looking forward to pair programming with Andrea!
 
 ### Andrea
