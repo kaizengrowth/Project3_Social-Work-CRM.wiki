@@ -6,5 +6,8 @@ COMPLETED:
 4. Set up initial React views and components, back end passport/auth (Kai)
 5. Set up Student Profile and Student List components (Bartin)
 
+![](https://github.com/kaizenagility/ImageHosting/blob/master/ToDo.jpg)
+
 GOAL FOR TOMORROW:  
 Authentication and user registration from backend to front end
+
