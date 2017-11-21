@@ -17,3 +17,7 @@ Our morning check-in, and what we accomplished today:
 
 ![Our morning check-in and what we accomplished today!](https://github.com/kaizenagility/ImageHosting/blob/master/MorningCheckin.jpg)
 
+User flow put together by Andrea:
+
+![User flow put together by Andrea](https://github.com/kaizenagility/ImageHosting/blob/master/UserFlow.jpg)
+
