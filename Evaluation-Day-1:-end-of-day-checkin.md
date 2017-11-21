@@ -9,7 +9,7 @@
 ![](https://github.com/kaizenagility/ImageHosting/blob/master/ToDo.jpg)
 
 
-### GOAL FOR TOMORROW:  
+## GOAL FOR TOMORROW:  
 Authentication and user registration from backend to front end
 
 
