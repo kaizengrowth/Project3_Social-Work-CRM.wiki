@@ -36,8 +36,8 @@ _(∆)_ Bracing myself for tackling the things i'm most uncomfortable with in Re
 
 
 ### Andrea
-_(+)_ <br>
-_(∆)_
+_(+)_ Student List and Student Profile rendered!!!<br>
+_(∆)_ need to map out components etc, need the data map 
 
 
 ***
