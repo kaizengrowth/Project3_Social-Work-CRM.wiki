@@ -1,8 +1,8 @@
 # COMPLETED:
 
-1. 
-2. 
-3. 
+1. Working view for Social Worker Dashboard, including priority displays. (Bartin)
+2. Updated migration and seeds for intake forms. Digital ERD. Started backend routes for Intake form. (Andrea)
+3. Put in Express and React code for authentication/login/passport. (Kai)
 
 ![](https://github.com/kaizenagility/ImageHosting/blob/master/Screen%20Shot%202017-11-21%20at%204.05.25%20PM.png)
 
@@ -32,8 +32,8 @@ _(+)_ <br>
 _(∆)_ 
 
 ### Kai 
-_(+)_  <br>
-_(∆)_ 
+_(+)_ It's a relief to have the social worker dashboard working! <br>
+_(∆)_ Better communication and code reviews for what we did the night before, so that there's no repeat work. Tardiness! Morale.
 
 
 ***
