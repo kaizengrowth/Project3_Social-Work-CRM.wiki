@@ -11,3 +11,9 @@ COMPLETED:
 GOAL FOR TOMORROW:  
 Authentication and user registration from backend to front end
 
+=========
+
+Our morning check-in, and what we accomplished today:
+
+![Our morning check-in and what we accomplished today!](https://github.com/kaizenagility/ImageHosting/blob/master/MorningCheckin.jpg)
+
