@@ -29,13 +29,16 @@ Authentication and user registration from backend to front end
 _(+)_ I think we worked really well together! We checked off almost everything on our list for today. We are keeping a great pace! GO TEAM! <br>
 _(∆)_ Let's do a check-in as soon as we get together in the morning tomorrow. :-) Looking forward to pair programming with Andrea!
 
-### Andrea
-_(+)_ <br>
-_(∆)_
 
 ### Bartin
 _(+)_  I'm very excited about getting our data to render on screen! <br>
 _(∆)_ Bracing myself for tackling the things i'm most uncomfortable with in React and Express, forms and auth.
+
+
+### Andrea
+_(+)_ <br>
+_(∆)_
+
 
 ***
 
