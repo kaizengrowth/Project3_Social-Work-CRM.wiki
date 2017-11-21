@@ -34,8 +34,8 @@ _(+)_ <br>
 _(∆)_
 
 ### Bartin
-_(+)_ <br>
-_(∆)_
+_(+)_  I'm very excited about getting our data to render on screen! <br>
+_(∆)_ Bracing myself for tackling the things i'm most uncomfortable with in React and Express, forms and auth.
 
 ***
 
