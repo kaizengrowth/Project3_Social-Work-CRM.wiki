@@ -23,17 +23,10 @@ Authentication and user registration from backend to front end
 
 ***
 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg .tg-yw4l{vertical-align:top}
-</style>
-<table class="tg">
-  <tr>
-    <th class="tg-yw4l"></th>
-  </tr>
-</table>
+STAND-UPS & EVALUATIONS:
+
+_Kai_ -- (+) I think we worked really well together! We checked off almost everything on our list for today. We are keeping a great pace! GO TEAM!
+(∆) Let's do a check-in as soon as we get together in the morning tomorrow. :-) Looking forward to pair programming with Andrea!
 
 ***
 
