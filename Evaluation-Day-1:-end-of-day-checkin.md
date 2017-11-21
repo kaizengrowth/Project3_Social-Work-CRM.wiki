@@ -9,7 +9,7 @@
 ![](https://github.com/kaizenagility/ImageHosting/blob/master/ToDo.jpg)
 
 
-# GOAL FOR TOMORROW:  
+### GOAL FOR TOMORROW:  
 Authentication and user registration from backend to front end
 
 
@@ -30,11 +30,11 @@ _(+)_ I think we worked really well together! We checked off almost everything o
 _(∆)_ Let's do a check-in as soon as we get together in the morning tomorrow. :-) Looking forward to pair programming with Andrea!
 
 ### Andrea
-_(+)_
+_(+)_ <br>
 _(∆)_
 
 ### Bartin
-_(+)_
+_(+)_ <br>
 _(∆)_
 
 ***
