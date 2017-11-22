@@ -25,7 +25,7 @@
 ***
 
 
-### Our morning check-in, and what we accomplished today:
+### Our morning check-in and what we accomplished today:
 
 ![Our morning check-in and what we accomplished today!](https://github.com/kaizenagility/ImageHosting/blob/master/ToDo.jpg)
 
