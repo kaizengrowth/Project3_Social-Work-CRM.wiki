@@ -35,8 +35,8 @@
 ## STAND-UPS & EVALUATIONS:
 
 ### Bartin
-_(+)_   <br>
-_(∆)_ 
+_(+)_ Our registration form is adding new students to our database! <br>
+_(∆)_ Set my alarm clock.
 
 ### Andrea
 _(+)_ <br>
