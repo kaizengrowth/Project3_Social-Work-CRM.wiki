@@ -8,8 +8,18 @@
 
 
 ## GOAL FOR TOMORROW:  
+1. If login/auth is done tonight: focus is on permissions (NPM cancan, profilecontroller)
+2. Paired programming on App.js Routing - public or profilecontroller
+3. Student Profile page
+4. Routes: profile, register, dashboard, intake
 
+## GOAL FOR THANKSGIVING BREAK:
+Intake form and Resources conditionally rendering on Profile
 
+## AFTER BREAK
+1. Referral "to do list" / messages between social worker and students
+2. Case Conferences
+3. Referral Feedback
 
 ***
 
