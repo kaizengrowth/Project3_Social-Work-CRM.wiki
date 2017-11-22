@@ -43,7 +43,7 @@ _(+)_ <br>
 _(∆)_ 
 
 ### Kai 
-_(+)_ It's a relief to have the social worker dashboard working! <br>
+_(+)_ It's a relief to have the social worker dashboard working! We have great communication and teamwork overall.  <br>
 _(∆)_ Better communication and code reviews for what we did the night before, so that there's no repeat work. Tardiness! Morale.
 
 
