@@ -39,8 +39,8 @@ _(+)_ Our registration form is adding new students to our database! <br>
 _(∆)_ Set my alarm clock.
 
 ### Andrea
-_(+)_ <br>
-_(∆)_ 
+_(+)_ Registration is up and running! 🦑<br>
+_(∆)_ Stick to our AM Routine. code review, review day's goals, MVP revalidation/reivew, etc.
 
 ### Kai 
 _(+)_ It's a relief to have the social worker dashboard working! We have great communication and teamwork overall.  <br>
