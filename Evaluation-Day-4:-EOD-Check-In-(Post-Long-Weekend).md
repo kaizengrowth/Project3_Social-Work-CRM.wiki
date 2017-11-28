@@ -18,6 +18,7 @@
 1.  Authentication
 2.  Page View Permissions / conditional render
 3.  Resources-Conditional render based on boolean inputs in Intake Form
+4.  CSS
 
 # Tonight:
 * Registration CR(done-ish?) UD (NTB done)
