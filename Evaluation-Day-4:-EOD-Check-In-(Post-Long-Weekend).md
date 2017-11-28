@@ -14,17 +14,17 @@
 * Date field is doesn't allow for input and keeps resetting whether manual type or calendar click.
 * Does not write to the table-no intake answers are captured, therefor no resources are rendered.
 
-#What still needs to be done
+# What still needs to be done
 1.  Authentication
 2.  Page View Permissions / conditional render
 3.  Resources-Conditional render based on boolean inputs in Intake Form
 
-#Tonight:
+# Tonight:
 Registration CR(done-ish?) UD (NTB done)
 Intake CRUD (NTB done)
 
-#Tomorrow:
+# Tomorrow:
 Auth
 Social Worker/Dashboard View buildout
 
-#Issue: We keep doing Authentication concurrent with Express/React buildout and every time we make progress on one, the other breaks.  Should we pause Authentication until we have full CRUD?
+# Issue: We keep doing Authentication concurrent with Express/React buildout and every time we make progress on one, the other breaks.  Should we pause Authentication until we have full CRUD?
