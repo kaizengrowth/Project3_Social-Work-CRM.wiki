@@ -20,8 +20,8 @@
 3.  Resources-Conditional render based on boolean inputs in Intake Form
 
 # Tonight:
-Registration CR(done-ish?) UD (NTB done)
-Intake CRUD (NTB done)
+* Registration CR(done-ish?) UD (NTB done)
+* Intake CRUD (NTB done)
 
 # Tomorrow:
 Auth
